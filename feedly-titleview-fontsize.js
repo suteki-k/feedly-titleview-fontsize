@@ -4,7 +4,7 @@
 // @version      1.1.0
 // @description  Feedlyリストのタイトル・説明フォントサイズ統一、隙間ゼロ、高さ抑え
 // @author       zzznu
-// @license      MIT
+// @license      LicenseRef-MITNC-1.0
 // @match        https://feedly.com/*
 // @match        https://*.feedly.com/*
 // @grant        none
